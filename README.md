@@ -1,16 +1,31 @@
-## Hi there 👋
+### Salut, je suis Gabriel 👋
 
-<!--
-**Nimro59/Nimro59** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en **Licence Informatique Générale**, je me passionne pour le développement logiciel, l'architecture backend et l'optimisation algorithmique.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Projet en cours : **[PingMaster](https://github.com/Nimro59/PingMaster)**
+
+Une application de gestion sportive complète pour club de Tennis de Table.
+- **Backend** : API en Python avec base de données SQLite.
+- **Mobile** : Interface développée sous React Native / Expo.
+- **Logique** : Implémentation de l'algorithme officiel de calcul de points FFTT.
+
+---
+
+### 🛠 Compétences Techniques
+
+- **Langages** : Python, Java, C, JavaScript/TypeScript.
+- **Frameworks & Outils** : React Native, Git, Linux, Windsurf / VS Code.
+- **Spécialités** : Développement d'APIs, Gestion de bases de données relationnelles.
+
+---
+
+### 📫 Me contacter
+
+- **LinkedIn** : https://www.linkedin.com/in/gabriel-morin-
+- **Email** : moringabriel.pro@gmail.com
+
+---
+
+![Stats GitHub de Nimro59](https://github-readme-stats.vercel.app/api?username=Nimro59&show_icons=true&theme=tokyonight)
